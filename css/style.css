@@ -1,0 +1,153 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+.nav-bar {
+    display: flex;
+    justify-content: space-between;
+    margin: 20px;
+    padding: 0 100px;
+    /* border: 1px solid black; */
+}
+
+.nav-bar a{
+    padding: 20px;
+    text-decoration: none;
+    color: #312440;
+}
+
+.nav-bar a:hover{
+    color: #7befb2;
+}
+
+.nav-bar-icon {
+    font-size: 1.2rem;
+    /* margin: 0 10px; */
+    padding: 0 20px 0 0;
+}
+
+.nav-bar-items {
+    font-size: 14px;
+    text-align: center;
+    margin: 5px 0 0 0;
+}
+
+.first-container {
+    display: flex;
+    /* align-items: row; */
+    background-color: #312440;
+    color: white;
+    /* margin-top: 20px; */
+    padding: 30px;
+    /* width: 100vw; */
+}
+
+.header-main-txt {
+    /* border: 1px solid black; */
+    display: flex;
+    flex-direction: column;
+    width: 33%;
+    margin: 30px 0 20px 55px;
+    padding: 0 0 30px 55px;
+}
+
+.header-main-txt p{
+    font-size: 19px;
+    font-weight: 100;
+    /* margin: 0 0 0 20px; */
+}
+
+.header-main-txt h2{
+    font-size: 40px;
+    line-height: 45px;
+    width: 69%;
+    margin-top: 0;
+    /* margin-left: 20px; */
+}
+
+.header-btn {
+    display: flex;
+    margin: 0 0 10px 0;
+    /* padding: 10px; */
+}
+
+.header-img {
+    margin-top: 50px;
+}
+
+#first-btn{
+    width: 27%;
+    margin: 10px 10px  20px 0;
+    background-color: #312440;
+    border: 3px solid #7befb2;
+    color: white;
+    height: 50px;
+    font-size: 15px;
+}
+
+#first-btn:hover {
+    color: #7befb2;
+}
+
+#second-btn {
+    width: 27%;
+    margin: 10px 10px  20px 0;
+    background-color: #7befb2;
+    border: 0;
+    color: #312440;
+    font-size: 15px;
+}
+
+#second-btn:hover {
+    color: white;
+}
+
+.second-container {
+    background-color: #7befb2;
+    padding: 30px;
+}
+
+.txt-container {
+    margin: 0 20px 0 55px;
+    padding: 0 0 0 55px;
+
+}
+.purple-font-size-1 {
+    font-size: 1.2rem;
+    color: #312440;
+    font-weight: 400;
+}
+
+.purple-font-size-2 {
+    font-size: 1.3rem;
+    font-weight: 200;
+}
+
+.cardholder {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+}
+
+.card {
+    margin: 20px;
+    /* padding: 0 12px; */
+    text-align: center;
+    width: 20%;
+}
+
+.card img {
+    width: 100%;
+    border: 3px 3px 0 3px solid #312440;
+    /* margin: 0; */
+}
+
+.card h2 {
+    width: 100%;
+    background-color: #312440;
+    color: white;
+    margin: 0 0  50px 0;
+    /* padding: 0 0 16px 0; */
+}
