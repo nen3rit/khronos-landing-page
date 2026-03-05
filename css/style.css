@@ -140,8 +140,7 @@ body {
 
 .card img {
     width: 100%;
-    border: 3px 3px 0 3px solid #312440;
-    /* margin: 0; */
+    /* border: 3px 3px 0 3px solid #312440; */
 }
 
 .card h2 {
@@ -149,5 +148,4 @@ body {
     background-color: #312440;
     color: white;
     margin: 0 0  50px 0;
-    /* padding: 0 0 16px 0; */
 }
